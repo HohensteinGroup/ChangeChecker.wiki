@@ -21,8 +21,6 @@ _This is where you start if parts of your model contains logic which should not 
 The input object and all childs will be associated with an unique "objectId" using symbols ([MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol))! This is how "createDiff" will match the corresponding objects later on.
 
 ## createDiff
-_If you think about the diff you must think about memory, references and values._
-
 This method transforms the incoming data to the following three structures:
 * ObjectDiff
   * PropertyDiff
