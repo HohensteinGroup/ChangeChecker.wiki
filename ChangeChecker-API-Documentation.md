@@ -26,9 +26,7 @@ This method creates the diff which contains this three structures:
 #### $isDeleted
 This flag is set to true, if an object is not referenced by any other object anymore. 
 This means you can delete an object from an array, but $isDeleted is still false, if the object is referenced by another object as well.
-
 #### $isChanged
 This flag is set to true, if any properties **value** or **reference** has changed.
-
 #### $isChanged
 The $isCreated flag should be clear: The object must not be present in the snapshot.
