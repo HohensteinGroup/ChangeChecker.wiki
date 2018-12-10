@@ -1,3 +1,5 @@
+_If you think about the diff you must think about memory, references and values._
+
 # Diff structures
 All custom properties are prefixed with a "$" to avoid name collisions.
 
