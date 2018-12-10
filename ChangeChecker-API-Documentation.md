@@ -1,0 +1,12 @@
+# ChangeChecker API Documentation
+
+This document descripes the "ChangeChecker" API in more detail including limitations and edge cases.
+
+## takeSnapshot
+
+This method simply builds up a clone by recursing through the input object while maintaining a map of previously visited references in order to avoid infinitely traversing cycles.
+-Function, set only and "__" (double underscore) prefixed Property get ignored.
+-Get only properties will be transformed to non writable properties.
+-The prototype chain does get walked but not duplicated (the clone owns all properties).
+-If a plugin matches for any node of the incoming object (via "isMatch") the provided "clone" method gets called to obtain the copy.
+**This is where you start if parts of your model contains logic which should not stripped out or the prototype is importent.**
