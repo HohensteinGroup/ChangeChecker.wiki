@@ -18,7 +18,7 @@ This method simply builds up a clone by recursing through the input object while
 _This is where you start if parts of your model contains logic which should not stripped out or the prototype is importent._
 
 **Important note:**
-The input object and all childs will be associated with an unique "objectId" using symbols ([MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol))! This is how "createDiff" will match the corresponding objects later on.
+The input object and all childs will be associated with an unique "objectId" using symbols ([MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol))! This is how "createDiff" will match the corresponding objects of the snapshot and the model later on.
 
 ## createDiff
 This method transforms the incoming data to the following three structures:
