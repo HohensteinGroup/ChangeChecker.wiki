@@ -13,3 +13,11 @@ _This is where you start if parts of your model contains logic which should not 
 
 **Important note:**
 The input object and all childs will be associated with an unique "objectId" using symbols ([MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol))! This is how "createDiff" will match the corresponding objects later on.
+
+## createDiff
+_If you think about the diff you must think about memory, references and values._
+
+This method visits all objects of the snapshot and the present model. If an object is not referenced by any other object it gets marked as deleted ($isDeleted). 
+This means 
+* you can delete an object from an array, but $isDeleted is still false, if the object is referenced by another object as well.
+* 
