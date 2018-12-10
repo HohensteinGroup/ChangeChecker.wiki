@@ -24,7 +24,7 @@ declare module "./types" {
 ```
 
 ## Reference plugins
-Sometimes it is important that to keep getter and setter functions alive.
+Sometimes it is important to keep getter and setter functions alive.
 To overwrite the default structural cloning implement this interface
 ```ts
 export interface IReferenceLikePlugin<T> {
