@@ -19,7 +19,7 @@ _If you think about the diff you must think about memory, references and values.
 
 This method creates the diff which contains this three structures:
 * ObjectDiff
- * PropertyDiff
+  * PropertyDiff
 * ArrayDiff
 
 ### ObjectDiff
