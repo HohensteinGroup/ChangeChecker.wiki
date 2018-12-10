@@ -17,7 +17,7 @@ The input object and all childs will be associated with an unique "objectId" usi
 ## createDiff
 _If you think about the diff you must think about memory, references and values._
 
-This method transforms the incoming creates the diff which contains this three structures:
+This method transforms the incoming data to the following three structures:
 * ObjectDiff
   * PropertyDiff
 * ArrayDiff
