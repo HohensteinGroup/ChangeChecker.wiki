@@ -27,3 +27,5 @@ This method transforms the incoming data to the following three structures:
 * ObjectDiff
   * PropertyDiff
 * ArrayDiff
+
+see ["Diff structures"](https://github.com/HohensteinGroup/ChangeChecker/wiki/Diff-structures)
