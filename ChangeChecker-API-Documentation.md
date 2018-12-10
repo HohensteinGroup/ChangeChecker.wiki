@@ -29,3 +29,4 @@ This method transforms the incoming data to the following three structures:
 see ["Diff structures"](https://github.com/HohensteinGroup/ChangeChecker/wiki/Diff-structures)
 
 ## withPlugin
+To extend change-checker add plugins described [here](https://github.com/HohensteinGroup/ChangeChecker/wiki/Plugins).
