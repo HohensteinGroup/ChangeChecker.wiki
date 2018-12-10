@@ -18,6 +18,9 @@ The input object and all childs will be associated with an unique "objectId" usi
 _If you think about the diff you must think about memory, references and values._
 
 This method creates the diff which contains this three structures:
+* ObjectDiff
+** PropertyDiff
+* ArrayDiff
 
 ### ObjectDiff
 #### $isDeleted
