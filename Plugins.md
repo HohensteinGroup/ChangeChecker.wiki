@@ -15,7 +15,7 @@ export interface IValueLikePlugin<T> {
 ```
 
 ### What is this "ICloneContext"?
-At the moment the context provides just a single function "clone<T>(obj: T): T". This function is meant to be used to pass child objects back to the clone pipeline. Thas how you can use the inner structural clone algorithm including all installed plugins.
+At the moment the context provides just a single function "clone<T>(obj: T): T". This function is meant to be used to pass child objects back to the clone pipeline. This is how you can use the inner structural clone algorithm including all installed plugins.
 
 
 To tell the type system that your "value like" should be no longer an [DiffObject](https://github.com/HohensteinGroup/ChangeChecker/wiki/Diff-structures#objectdiff) in the diff you have to extend the "IValueLikeRegistry" interface using [declaration mergin](https://www.typescriptlang.org/docs/handbook/declaration-merging.html).
