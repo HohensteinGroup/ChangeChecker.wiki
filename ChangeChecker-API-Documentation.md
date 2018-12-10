@@ -18,6 +18,8 @@ The input object and all childs will be associated with an unique "objectId" usi
 _If you think about the diff you must think about memory, references and values._
 
 This method visits all objects of the snapshot and the present model. If an object is not referenced by any other object it gets marked as deleted ($isDeleted). 
-This means 
-* you can delete an object from an array, but $isDeleted is still false, if the object is referenced by another object as well.
-* 
+This means you can delete an object from an array, but $isDeleted is still false, if the object is referenced by another object as well.
+
+The $isChanged flag is set to true, if any properties **value** or **reference** has changed.
+
+The $isCreated flag should be clear: The object must not be present in the snapshot.
