@@ -9,4 +9,7 @@ This method simply builds up a clone by recursing through the input object while
 -Get only properties will be transformed to non writable properties.
 -The prototype chain does get walked but not duplicated (the clone owns all properties).
 -If a plugin matches for any node of the incoming object (via "isMatch") the provided "clone" method gets called to obtain the copy.
-**This is where you start if parts of your model contains logic which should not stripped out or the prototype is importent.**
+_This is where you start if parts of your model contains logic which should not stripped out or the prototype is importent._
+
+**Important note:**
+The input object and all childs will be associated with an unique "objectId" using symbols ([MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol))! This is how "createDiff" will match the corresponding objects later on.
