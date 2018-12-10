@@ -26,7 +26,7 @@ This method transforms the incoming data to the following three structures:
 ### ObjectDiff
 #### $isDeleted
 This flag is set to true, if an object is not referenced by any other object anymore. 
-This means you can delete an object from an array, but $isDeleted is still false, if the object is referenced by another object as well.
+This means you can delete an object from an array, but $isDeleted is still false because the object is referenced by another object as well.
 #### $isChanged
 This flag is set to true, if any properties **value** or **reference** has changed.
 #### $isChanged
