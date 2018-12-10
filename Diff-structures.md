@@ -9,11 +9,11 @@ The flag is set to true, if the object is present in the snapshot but not in the
 ### $isCreated
 The flag is set to true, if the object is not present in the snapshot but in the model.
 ### $isChanged
-This flag is set to true, if any properties **value** or **reference** has changed.
+This flag is set to true, if any properties value or reference has changed.
 
 ## PropertyDiff
 ### $isCreated
-The flag is set to true, if the **value**, **"value like"** or **reference** of the property has changed.
+The flag is set to true, if the value, "value like" or reference of the property has changed.
 ### $formerValue
 This is the former value, "value like" or reference. If the property referenced an object in the snapshot $formerValue is bound to the related ObjectDiff.
 ### $value
