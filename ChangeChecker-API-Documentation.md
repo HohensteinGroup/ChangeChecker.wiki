@@ -24,7 +24,7 @@ This method creates the diff which contains this three structures:
 
 ### ObjectDiff
 #### $isDeleted
-This method visits all objects of the snapshot and the present model. If an object is not referenced by any other object it gets marked as deleted. 
+This flag is set to true, if an object is not referenced by any other object anymore. 
 This means you can delete an object from an array, but $isDeleted is still false, if the object is referenced by another object as well.
 
 #### $isChanged
