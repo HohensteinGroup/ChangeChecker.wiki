@@ -1,0 +1,33 @@
+# Diff structures
+
+## ObjectDiff
+Every property of the snapshot and the model will be transformed to a PropertyDiff.
+
+### $isDeleted
+The flag is set to true, if the object is present in the snapshot but not in the model.
+### $isCreated
+The flag is set to true, if the object is not present in the snapshot but in the model.
+### $isChanged
+This flag is set to true, if any properties **value** or **reference** has changed.
+
+## PropertyDiff
+### $isCreated
+The flag is set to true, if the **value**, **"value like"** or **reference** of the property has changed.
+### $formerValue
+This is the former value, "value like" or reference. If the property referenced an object in the snapshot $formerValue is bound to the related ObjectDiff.
+### $value
+This is the present value, "value like" or reference. If the property referenced an object in the snapshot $formerValue is bound to the related ObjectDiff
+
+## ArrayDiff
+### $deleted
+This property contains all deleted values, "value likes" and the diffs of the deleted objects or arrays.
+### $inserted
+This property contains all inserted values, "value likes" and the diffs of the deleted objects or arrays.
+### $other
+This property contains all values, "value likes" and the diffs of the objects and arrays not in $deleted and $inserted.
+### $isDeleted
+The flag is set to true, if the array is present int the snapshot but not in the model.
+### $isCreated
+The flag is set to true, if the array is not present in the snapshot but in the model.
+### $isChanged
+This flag is set to true, $deleted or $inserted contains any entry.
