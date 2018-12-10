@@ -1,4 +1,5 @@
 # Diff structures
+All custom properties are prefixed with a "$" to avoid name collisions.
 
 ## ObjectDiff
 Every property of the snapshot and the model will be transformed to a PropertyDiff.
@@ -31,3 +32,9 @@ The flag is set to true, if the array is present int the snapshot but not in the
 The flag is set to true, if the array is not present in the snapshot but in the model.
 ### $isChanged
 This flag is set to true, $deleted or $inserted contains any entry.
+
+# Member all structures share
+## $isDirty()
+This function performs a deep dirty check by recursiv traversing all child nodes looking for true $isChanged, $isDeleted, $isCreated fields.
+## $unwrap
+This function reconstructs the present or former model by recursiv traversing all child choosing the $formerValue or $value of PropertyDiffs and composing $other with $deleted or $inserted for ArrayDiffs.
