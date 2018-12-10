@@ -22,3 +22,18 @@ declare module "./types" {
     }
 }
 ```
+
+## Reference plugins
+Sometimes it is important that to keep getter and setter functions alive.
+To overwrite the default structural cloning implement this interface
+```ts
+export interface IReferenceLikePlugin<T> {
+    name: string;
+    isMatch: (instance: any) => instance is T;
+    isValueLikePlugin: false;
+
+    clone?: (context: ICloneContext, instance: T) => T;
+}
+```
+# What is this "ICloneContext"?
+At the moment the context provides just a single function "clone(obj: T): T". This function is meant to be used to pass child object back to the clone pipeline. Thas how you can use the inner structural clone algorithm including all installed plugins.
