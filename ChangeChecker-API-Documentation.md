@@ -1,6 +1,6 @@
 # ChangeChecker API Documentation
 
-This document descripes the "ChangeChecker" API in more detail including limitations and edge cases.
+This document descripes the "ChangeChecker" API in more detail, including limitations and edge cases.
 
 From now on I distinguish between three differente data structures:
 * arrays 
