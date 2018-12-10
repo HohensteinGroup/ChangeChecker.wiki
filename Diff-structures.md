@@ -36,5 +36,5 @@ This flag is set to true, $deleted or $inserted contains any entry.
 # Member all structures share
 ## $isDirty()
 This function performs a deep dirty check by recursiv traversing all child nodes looking for true $isChanged, $isDeleted, $isCreated fields.
-## $unwrap
+## $unwrap(Era.Former | Era.Present)
 This function reconstructs the present or former model by recursiv traversing all child choosing the $formerValue or $value of PropertyDiffs and composing $other with $deleted or $inserted for ArrayDiffs.
