@@ -2,6 +2,12 @@
 
 This document descripes the "ChangeChecker" API in more detail including limitations and edge cases.
 
+From now on I distinguish between three differente data structures:
+* arrays 
+* objects
+* "value likes" (Objects who behave like values e.g. [decimal.js](https://github.com/MikeMcl/decimal.js/))
+
+
 ## takeSnapshot
 
 This method simply builds up a clone by recursing through the input object while maintaining a map of previously visited references in order to avoid infinitely traversing cycles.
@@ -25,9 +31,30 @@ This method transforms the incoming data to the following three structures:
 
 ### ObjectDiff
 #### $isDeleted
-This flag is set to true, if an object is not referenced by any other object anymore. 
-This means you can delete an object from an array, but $isDeleted is still false because the object is referenced by another object as well.
+The flag is set to true, if the object is present in the snapshot but not in the model.
+#### $isCreated
+The flag is set to true, if the object is not present in the snapshot but in the model.
 #### $isChanged
 This flag is set to true, if any properties **value** or **reference** has changed.
+
+### PropertyDiff
+#### $isCreated
+The flag is set to true, if the **value**, **"value like"** or **reference** of the property has changed.
+#### $formerValue
+This is the former value, "value like" or reference. If the property referenced an object in the snapshot $formerValue is bound to the related ObjectDiff.
+#### $value
+This is the present value, "value like" or reference. If the property referenced an object in the snapshot $formerValue is bound to the related ObjectDiff
+
+### ArrayDiff
+#### $deleted
+This property contains all deleted values, "value likes" and the diffs of the deleted objects or arrays.
+#### $inserted
+This property contains all inserted values, "value likes" and the diffs of the deleted objects or arrays.
+#### $other
+This property contains all values, "value likes" and the diffs of the objects and arrays not in $deleted and $inserted.
+#### $isDeleted
+The flag is set to true, if the array is present int the snapshot but not in the model.
+#### $isCreated
+The flag is set to true, if the array is not present in the snapshot but in the model.
 #### $isChanged
-The $isCreated flag should be clear: The object must not be present in the snapshot.
+This flag is set to true, $deleted or $inserted contains any entry.
