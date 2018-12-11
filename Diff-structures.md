@@ -1,4 +1,4 @@
-_Beware: When creating diffs, only changes in references are taken into account.
+_Beware: When creating diffs, only changes of references are taken into account.
 This means a change will not be detected if only the inner value of a reference changed but not the reference itself._
 
 # Diff structures
