@@ -5,6 +5,7 @@ This document describes the "ChangeChecker" API in more detail, including limita
 From now on I will distinguish between three different data structures:
 * arrays 
 * objects
+* values (strings, numbers, null etc.)
 * "value likes" (Objects who behave like values e.g. [decimal.js](https://github.com/MikeMcl/decimal.js/))
 
 
