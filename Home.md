@@ -4,3 +4,4 @@ If you haven't read it please read the [README](https://github.com/HohensteinGro
 
 Here you get more detailed information you may not understand otherwise.
 
+[![Edit 74kzw3v2yj](https://codesandbox.io/static/img/play-codesandbox.svg)](https://codesandbox.io/s/74kzw3v2yj)
