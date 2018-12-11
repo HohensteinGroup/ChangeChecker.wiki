@@ -1,5 +1,5 @@
 _Beware: When creating diffs, only changes in references are taken into account.
-This means a diff will not be detected if only the value of a reference changed but not the reference itself._
+This means a change will not be detected if only the inner value of a reference changed but not the reference itself._
 
 # Diff structures
 All custom properties are prefixed with a "$" to avoid name collisions.
