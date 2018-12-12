@@ -20,7 +20,7 @@ At the moment the context provides just a single function "clone<T>(obj: T): T".
 
 To tell the type system that your "value like" should no longer be a [DiffObject](https://github.com/HohensteinGroup/ChangeChecker/wiki/Diff-structures#objectdiff) in the diff, you have to extend the "IValueLikeRegistry" interface using [declaration merging](https://www.typescriptlang.org/docs/handbook/declaration-merging.html).
 ```ts
-declare module "./types" {
+declare module "change-checker/types/ValueLikeRegistry" {
     export interface IValueLikeRegistry {
         decimal: Decimal;
     }
