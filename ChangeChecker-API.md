@@ -12,9 +12,9 @@ From now on I will distinguish between three different data structures:
 ## takeSnapshot
 
 This method simply builds up a clone by recursing through the input object while maintaining a map of previously visited references in order to avoid infinitely traversing cycles.
-* Function, set only and "__" (double underscore) prefixed properties get ignored.
-* Get only properties will be transformed to non writable properties.
+* Properties of type 'Function' and "__" (double underscore) prefixed properties get ignored.
 * The prototype chain does get walked but not duplicated (the clone owns all properties).
+* Property descriptors, setters, and getters (as well as similar metadata-like features) are not duplicated.
 * If a plugin matches for any node of the incoming object (via "isMatch") the provided "clone" method gets called to obtain the copy.
 _This is where you start if parts of your model contain logic that should not be stripped out or the prototype is important._
 
